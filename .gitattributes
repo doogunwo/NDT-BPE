@@ -1,2 +1,4 @@
-compute/venv/** linguist-vendored
-scripts/** linguist-vendored
+compute/venv/** linguist-vendored=true
+**/venv/** linguist-vendored=true
+scripts/** linguist-vendored=true
+*.py linguist-vendored=true
